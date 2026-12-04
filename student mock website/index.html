@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Student Portfolio</title>
+  <style>
+:root {
+  --paper: #eef3f2;
+  --ink: #14213d;
+  --teal: #0f766e;
+  --sun: #ffd23f;
+  --line: #c5d3d0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.15; }
+
+a { color: var(--teal); }
+
+a:focus-visible, .button:focus-visible {
+  outline: 3px solid var(--sun);
+  outline-offset: 3px;
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+}
+
+.logo { font-weight: 700; color: var(--ink); text-decoration: none; }
+
+nav { display: flex; gap: 1.25rem; }
+nav a { color: var(--ink); text-decoration: none; }
+nav a:hover { text-decoration: underline; text-decoration-color: var(--teal); text-underline-offset: 6px; }
+
+/* Layout */
+main { max-width: 60rem; margin: 0 auto; padding: 0 1.5rem; }
+
+.hero { padding: 4rem 0 5rem; }
+
+.hero h1 {
+  font-size: clamp(2.4rem, 7vw, 4.5rem);
+  max-width: 14em;
+  margin-bottom: 1.25rem;
+}
+
+.hero p { max-width: 34rem; font-size: 1.15rem; margin-bottom: 2rem; }
+
+.button {
+  display: inline-block;
+  background: var(--sun);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 999px;
+}
+.button:hover { background: var(--ink); color: var(--sun); }
+
+/* Sections */
+.block { padding: 3rem 0; border-top: 2px solid var(--line); }
+.block h2 { font-size: 1.9rem; margin-bottom: 1rem; }
+.block p { max-width: 38rem; }
+
+/* Projects */
+.projects { list-style: none; display: grid; gap: 1.5rem; }
+
+.projects li { border-left: 5px solid var(--teal); padding-left: 1.25rem; }
+.projects h3 { font-size: 1.3rem; margin-bottom: 0.25rem; }
+
+@media (min-width: 700px) {
+  .projects { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Footer */
+.site-footer {
+  max-width: 60rem;
+  margin: 2rem auto 0;
+  padding: 2rem 1.5rem;
+  border-top: 2px solid var(--line);
+  font-size: 0.9rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#top">Your Name</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>I build small things and learn how they work.</h1>
+      <p>Student exploring computers, networks and the web. This is where I keep my projects and notes.</p>
+      <a class="button" href="#projects">See my projects</a>
+    </section>
+
+    <section id="about" class="block">
+      <h2>About me</h2>
+      <p>I'm a student who likes taking things apart to see what's inside, from PC hardware to the way data moves across a network. I'm learning HTML and CSS to share what I make.</p>
+    </section>
+
+    <section id="projects" class="block">
+      <h2>Projects</h2>
+      <ul class="projects">
+        <li>
+          <h3>Home network map</h3>
+          <p>A diagram of my router, devices and IP ranges, with notes on how each part connects.</p>
+        </li>
+        <li>
+          <h3>PC build log</h3>
+          <p>Parts list, assembly steps and the mistakes I made along the way.</p>
+        </li>
+        <li>
+          <h3>This website</h3>
+          <p>Built with plain HTML and CSS, no frameworks.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="block">
+      <h2>Contact</h2>
+      <p>Want to say hello? Email me at <a href="mailto:you@example.com">you@example.com</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Your Name</p>
+  </footer>
+
+</body>
+</html>
